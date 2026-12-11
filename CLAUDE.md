@@ -18,7 +18,7 @@ Chaque membre peut utiliser une instance différente de Claude. Les conversation
 |---|---|
 | Règles communes (ce fichier) | `CLAUDE.md` |
 | Connaissances sur le projet | `CONTEXTE.md` |
-| Synthèse de l'avancement | `AVANCEMENT.md` (le statut de référence est dans GitHub Projects) |
+| Synthèse de l'avancement | `AVANCEMENT.md` (le statut de référence est dans GitHub Projects : https://github.com/users/Laroven/projects/1) |
 | Décisions et propositions | `DECISIONS.md` |
 | Qui fait quoi | `EQUIPE.md` |
 | Phases du projet | `ROADMAP.md` |

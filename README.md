@@ -3,6 +3,8 @@
 Espace collaboratif de conception, modélisation 3D, direction artistique, stratégie et communication autour de notre projet de montre.
 
 > Ce dépôt est **privé**. Il est la source de référence commune de l'équipe et de ses assistants Claude.
+>
+> Suivi des tâches : [Projet Montre — Pilotage](https://github.com/users/Laroven/projects/1) (GitHub Projects).
 
 ---
 
@@ -71,7 +73,7 @@ Chaque dossier principal contient un `README.md` qui explique son usage et ses r
 
 ## Méthode de collaboration
 
-1. Chaque tâche est une **Issue** GitHub, suivie dans le tableau **Projet Montre — Pilotage**.
+1. Chaque tâche est une **Issue** GitHub, suivie dans le tableau **[Projet Montre — Pilotage](https://github.com/users/Laroven/projects/1)** (vues : Kanban général, Par priorité, Par membre, Roadmap chronologique, Tâches à valider).
 2. On travaille sur une **branche par tâche**, jamais directement sur `main`.
 3. On intègre via une **Pull Request**, relue par au moins un autre membre.
 4. Les décisions sont consignées dans [DECISIONS.md](DECISIONS.md) (Proposition → À valider → Validée).

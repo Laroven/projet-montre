@@ -1,6 +1,6 @@
 # AVANCEMENT DU PROJET
 
-> **Référence du statut : GitHub Projects — « Projet Montre — Pilotage ».**
+> **Référence du statut : GitHub Projects — [« Projet Montre — Pilotage »](https://github.com/users/Laroven/projects/1).**
 > Ce fichier est une synthèse lisible par les assistants IA. Il ne remplace pas le tableau : en cas d'écart, le tableau fait foi. Mettre à jour cette synthèse à la fin de chaque mission (via la Pull Request de la mission).
 >
 > Dernière mise à jour : 2026-12-11
