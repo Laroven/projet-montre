@@ -27,10 +27,10 @@ Notre espace de travail commun pour le projet montre est prêt sur GitHub. C'est
 
 **Méthode de travail**
 
-1. Clone le dépôt avec GitHub Desktop, hors d'un dossier iCloud/OneDrive/Google Drive.
+1. Clone le dépôt avec GitHub Desktop, hors d'un dossier iCloud/OneDrive/Google Drive, puis place-toi sur **ta branche** : `membre/romain1180` ou `membre/hectorlavernhe` (menu *Current branch*).
 2. Lis dans l'ordre : `CLAUDE.md`, `README.md`, `CONTEXTE.md`, `EQUIPE.md`, `CONTRIBUTING.md`.
 3. Complète ta fiche dans `EQUIPE.md`.
-4. Pour chaque tâche : une Issue → une branche → une Pull Request relue par un autre membre.
+4. Tu travailles uniquement sur ta branche ; quand un travail est prêt, tu ouvres une Pull Request de ta branche vers `main`, relue par un autre membre. Pense à récupérer `main` dans ta branche avant chaque séance (*Branch → Update from main*).
 
 **Prompt d'initialisation à donner à ton Claude** (dans Claude Code, dossier `projet-montre` ouvert)
 
@@ -42,7 +42,7 @@ Le guide complet est dans `00_GESTION_PROJET/GUIDE_CLAUDE.md`.
 
 **Règles principales**
 
-- On ne travaille jamais directement sur `main` ; pas de force push.
+- On ne travaille jamais directement sur `main`, ni sur la branche d'un autre ; pas de force push.
 - On ne modifie pas le travail d'un autre sans son accord.
 - Un fichier Blender = une seule personne à la fois ; on crée une nouvelle version au lieu d'écraser.
 - Vidéos et rendus 4K : sur le stockage externe, avec le lien dans `RESSOURCES.md`.

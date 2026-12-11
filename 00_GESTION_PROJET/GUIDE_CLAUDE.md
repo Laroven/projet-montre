@@ -31,7 +31,7 @@ Au début de chaque nouvelle conversation, coller le **prompt d'initialisation**
 ```text
 Tu rejoins un projet collaboratif partagé sur GitHub entre trois personnes. Analyse le dépôt en commençant par CLAUDE.md, README.md, CONTEXTE.md, EQUIPE.md, AVANCEMENT.md, DECISIONS.md et ROADMAP.md. Identifie mon rôle, les décisions validées, les tâches en cours et les règles de collaboration. Tu dois travailler en cohérence avec les autres assistants IA du projet. Avant chaque mission, vérifie le contexte actualisé. Après chaque mission, documente ton travail et prépare sa synchronisation sur GitHub. Ne modifie pas les travaux des autres membres sans autorisation.
 
-Je suis : [Prénom] — membre-0X — identifiant GitHub : [identifiant].
+Je suis : [Prénom] — membre-0X — identifiant GitHub : [identifiant] — ma branche : membre/[identifiant en minuscules].
 ```
 
 ## 5. Récupérer les dernières modifications
@@ -39,20 +39,20 @@ Je suis : [Prénom] — membre-0X — identifiant GitHub : [identifiant].
 Avant chaque séance : dans GitHub Desktop, *Fetch origin* puis *Pull origin* sur `main`. Ou demander à Claude :
 
 ```text
-Vérifie la branche active et l'état local, puis récupère les dernières modifications de main sans écraser mon travail en cours. Résume ce qui a changé depuis ma dernière séance.
+Vérifie que je suis sur ma branche personnelle et l'état local, puis intègre les dernières modifications de main dans ma branche sans écraser mon travail en cours (signale-moi tout conflit). Résume ce qui a changé depuis ma dernière séance.
 ```
 
 ## 6. Commencer une nouvelle mission
 
 ```text
 Nouvelle mission : [description]. Tâche GitHub : #[numéro].
-Relis le contexte commun, puis crée une branche [feat/…-description] à partir de main à jour.
+Relis le contexte commun, vérifie que je suis sur ma branche personnelle à jour de main, puis travaille dessus (ou crée une sous-branche [feat/…-description] à partir d'elle si la tâche est importante).
 Propose-moi un plan avant de modifier des fichiers. Travaille uniquement dans [dossier(s)].
 ```
 
 Bonnes pratiques :
 
-- Une mission = une Issue = une branche.
+- Une mission = une Issue ; le travail se fait sur sa branche personnelle.
 - Passer la carte à « En cours » dans GitHub Projects.
 - Demander à Claude de signaler ses hypothèses et de ne rien inventer.
 
@@ -61,14 +61,14 @@ Bonnes pratiques :
 En fin de mission :
 
 ```text
-Mission terminée. Rédige le rapport de mission dans 00_GESTION_PROJET/rapports-membres/membre-0X/ à partir du modèle, propose la mise à jour d'AVANCEMENT.md, ajoute les décisions ou propositions dans DECISIONS.md, puis fais un commit explicite et pousse la branche. Prépare le texte de la Pull Request selon le modèle.
+Mission terminée. Rédige le rapport de mission dans 00_GESTION_PROJET/rapports-membres/membre-0X/ à partir du modèle, propose la mise à jour d'AVANCEMENT.md, ajoute les décisions ou propositions dans DECISIONS.md, puis fais un commit explicite sur ma branche personnelle et pousse-la. Prépare le texte de la Pull Request (de ma branche vers main) selon le modèle.
 ```
 
 Ensuite : relire les changements, créer la Pull Request, demander une relecture, passer la carte à « À valider ».
 
 ## 8. Éviter les conflits avec les autres membres
 
-- Toujours partir de `main` à jour.
+- Toujours travailler sur sa branche personnelle, mise à jour depuis `main`.
 - Ne modifier que les fichiers de sa mission ; les rapports vont dans son propre dossier `membre-0X/`.
 - Fichiers Blender / Photoshop / Illustrator : une seule personne à la fois, nouvelle version plutôt que réécriture ; l'annoncer dans l'Issue.
 - Modifications des fichiers communs (`AVANCEMENT.md`, `DECISIONS.md`) : courtes et vite fusionnées.
