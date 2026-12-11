@@ -4,9 +4,9 @@ Chaque membre (et son assistant Claude) dépose ses rapports de mission **dans s
 
 | Dossier | Membre |
 |---|---|
-| `membre-01/` | Membre 1 (à confirmer dans `EQUIPE.md`) |
-| `membre-02/` | Membre 2 (à confirmer dans `EQUIPE.md`) |
-| `membre-03/` | Membre 3 (à confirmer dans `EQUIPE.md`) |
+| `membre-01/` | Membre 1 — `Laroven` |
+| `membre-02/` | Membre 2 — `Romain1180` |
+| `membre-03/` | Membre 3 — `HectorLavernhe` |
 
 - Nommage : `AAAA-MM-JJ_sujet-court.md`.
 - Modèle : `MODELE_RAPPORT_MISSION.md`.
