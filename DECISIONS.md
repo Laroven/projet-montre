@@ -10,7 +10,7 @@
 
 ## Comment ajouter une entrée
 
-1. Prendre l'identifiant suivant (D007, D008…).
+1. Prendre l'identifiant suivant (D008, D009…).
 2. Remplir tous les champs ci-dessous.
 3. Ajouter l'entrée via une branche `docs/decision-DXXX` et une Pull Request.
 4. Passer au statut « Validée » uniquement après accord de l'équipe (en réunion consignée dans `00_GESTION_PROJET/comptes-rendus/` ou par approbation de la Pull Request par les membres concernés).
@@ -27,6 +27,7 @@
 | D004 | 2026-12-11 | Référence du suivi des tâches | À valider |
 | D005 | 2026-12-11 | Gestion des fichiers volumineux | Proposition |
 | D006 | 2026-12-11 | Répartition en trois pôles | Proposition |
+| D007 | 2026-12-11 | Organisation des branches | À valider |
 
 ---
 
@@ -95,6 +96,17 @@
 - **Membres concernés** : Toute l'équipe
 - **Statut** : Proposition
 - **Fichiers impactés** : `EQUIPE.md`, `ROADMAP.md`
+
+## D007 — Organisation des branches
+
+- **Identifiant** : D007
+- **Date** : 2026-12-11
+- **Sujet** : Organisation des branches
+- **Décision** : Une branche personnelle par membre (`membre/laroven`, `membre/romain1180`, `membre/hectorlavernhe`), créée à partir de `main`. Chacun travaille sur sa branche ; le travail est rassemblé dans `main` par Pull Request relue. Les branches personnelles ne sont pas supprimées après fusion.
+- **Justification** : Demande de Laroven ; isole le travail de chacun et limite les conflits, notamment sur les fichiers Blender.
+- **Membres concernés** : Toute l'équipe
+- **Statut** : À valider (décidée par Laroven, à confirmer par Romain1180 et HectorLavernhe)
+- **Fichiers impactés** : `CONTRIBUTING.md`, `CLAUDE.md`, `EQUIPE.md`, `README.md`, `00_GESTION_PROJET/GUIDE_CLAUDE.md`
 
 ---
 

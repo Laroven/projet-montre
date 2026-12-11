@@ -14,13 +14,13 @@ Nous concevons une montre et préparons sa mise en valeur. La modélisation 3D a
 
 ## Composition de l'équipe
 
-| Membre | Pôle proposé (à confirmer) | Identifiant GitHub |
-|---|---|---|
-| Membre 1 | Produit et modélisation 3D | à confirmer |
-| Membre 2 | Design et direction artistique | à confirmer |
-| Membre 3 | Stratégie, communication et digital | à confirmer |
+| Membre | Identifiant GitHub | Branche personnelle | Rôle |
+|---|---|---|---|
+| Membre 1 | `Laroven` | `membre/laroven` | à confirmer |
+| Membre 2 | `Romain1180` | `membre/romain1180` | à confirmer |
+| Membre 3 | `HectorLavernhe` | `membre/hectorlavernhe` | à confirmer |
 
-Le détail des rôles est dans [EQUIPE.md](EQUIPE.md). Les pôles sont des propositions, pas des affectations définitives.
+Trois pôles sont proposés (produit et modélisation 3D ; design et direction artistique ; stratégie, communication et digital). Leur attribution reste à décider : voir [EQUIPE.md](EQUIPE.md).
 
 ## Objectifs
 
@@ -74,8 +74,8 @@ Chaque dossier principal contient un `README.md` qui explique son usage et ses r
 ## Méthode de collaboration
 
 1. Chaque tâche est une **Issue** GitHub, suivie dans le tableau **[Projet Montre — Pilotage](https://github.com/users/Laroven/projects/1)** (vues : Kanban général, Par priorité, Par membre, Roadmap chronologique, Tâches à valider).
-2. On travaille sur une **branche par tâche**, jamais directement sur `main`.
-3. On intègre via une **Pull Request**, relue par au moins un autre membre.
+2. Chacun travaille sur **sa branche personnelle** (`membre/<identifiant>`), jamais directement sur `main`.
+3. On rassemble le travail dans `main` via une **Pull Request** depuis sa branche, relue par au moins un autre membre.
 4. Les décisions sont consignées dans [DECISIONS.md](DECISIONS.md) (Proposition → À valider → Validée).
 5. À la fin de chaque mission, un **rapport** est déposé dans `00_GESTION_PROJET/rapports-membres/membre-0X/`.
 

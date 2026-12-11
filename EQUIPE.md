@@ -20,8 +20,9 @@ Les dossiers `00_GESTION_PROJET/`, `01_BRIEF/` et `07_LIVRABLES/` sont communs �
 Nom et responsabilités à confirmer.
 
 - **Nom** : à confirmer
-- **Identifiant GitHub** : à confirmer
-- **Rôle** : à confirmer (pôle proposé : Produit et modélisation 3D)
+- **Identifiant GitHub** : `Laroven`
+- **Branche personnelle** : `membre/laroven`
+- **Rôle** : à confirmer (pôle à attribuer — voir « Pôles provisoires »)
 - **Responsabilités principales** : à confirmer
 - **Outils utilisés** : à confirmer
 - **Tâches attribuées** : voir GitHub Projects (filtre « Responsable »)
@@ -34,8 +35,9 @@ Nom et responsabilités à confirmer.
 Nom et responsabilités à confirmer.
 
 - **Nom** : à confirmer
-- **Identifiant GitHub** : à confirmer
-- **Rôle** : à confirmer (pôle proposé : Design et direction artistique)
+- **Identifiant GitHub** : `Romain1180`
+- **Branche personnelle** : `membre/romain1180`
+- **Rôle** : à confirmer (pôle à attribuer — voir « Pôles provisoires »)
 - **Responsabilités principales** : à confirmer
 - **Outils utilisés** : à confirmer
 - **Tâches attribuées** : voir GitHub Projects (filtre « Responsable »)
@@ -48,8 +50,9 @@ Nom et responsabilités à confirmer.
 Nom et responsabilités à confirmer.
 
 - **Nom** : à confirmer
-- **Identifiant GitHub** : à confirmer
-- **Rôle** : à confirmer (pôle proposé : Stratégie, communication et digital)
+- **Identifiant GitHub** : `HectorLavernhe`
+- **Branche personnelle** : `membre/hectorlavernhe`
+- **Rôle** : à confirmer (pôle à attribuer — voir « Pôles provisoires »)
 - **Responsabilités principales** : à confirmer
 - **Outils utilisés** : à confirmer
 - **Tâches attribuées** : voir GitHub Projects (filtre « Responsable »)
@@ -62,4 +65,5 @@ Nom et responsabilités à confirmer.
 ## Administration du dépôt
 
 - Propriétaire et administrateur du dépôt : compte GitHub `Laroven`.
-- Les autres membres reçoivent un accès en écriture (*Write*) : ils peuvent créer des branches, des Issues et des Pull Requests, sans droits d'administration.
+- `Romain1180` et `HectorLavernhe` sont invités comme collaborateurs (accès en écriture, sans droits d'administration) : ils peuvent créer des branches, des Issues et des Pull Requests.
+- L'ordre « Membre 1 / 2 / 3 » ne préjuge pas de l'attribution des pôles, qui reste à décider (D006).

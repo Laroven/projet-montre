@@ -31,7 +31,7 @@ Chaque membre peut utiliser une instance différente de Claude. Les conversation
 
 ## Avant chaque mission
 
-1. Vérifier la branche Git active et l'état des modifications locales (`git status`, `git branch --show-current`).
+1. Vérifier la branche Git active (elle doit être la branche personnelle du membre, `membre/<identifiant>`) et l'état des modifications locales (`git status`, `git branch --show-current`).
 2. Récupérer les dernières informations du projet sans écraser les travaux locaux (`git fetch` puis `git pull` uniquement si l'arbre de travail est propre ; sinon, signaler la situation au membre).
 3. Lire CLAUDE.md.
 4. Lire CONTEXTE.md.
@@ -89,7 +89,11 @@ Ne jamais déclarer une tâche terminée si les éléments attendus ne sont pas 
 ## Gestion de GitHub
 
 - La branche main contient les travaux intégrés et validés.
-- Créer une branche par tâche importante (`feat/produit-3d-…`, `feat/design-…`, `feat/digital-…`, `feat/marketing-…`, `docs/…`, `fix/…`).
+- Chaque membre travaille sur sa branche personnelle : `membre/laroven`, `membre/romain1180`, `membre/hectorlavernhe`. Identifier le membre au début de la mission et vérifier que la branche active est bien la sienne.
+- Ne jamais committer ni pousser sur `main` directement, ni sur la branche personnelle d'un autre membre.
+- Avant de travailler, intégrer `main` dans la branche personnelle (`git fetch origin` puis `git merge origin/main`) et signaler tout conflit au lieu de le résoudre seul.
+- Pour une tâche importante, une sous-branche peut être créée à partir de la branche personnelle (`feat/produit-3d-…`, `feat/design-…`, `feat/digital-…`, `feat/marketing-…`, `docs/…`, `fix/…`).
+- Le travail est rassemblé dans main par Pull Request depuis la branche personnelle ; les branches personnelles ne sont jamais supprimées.
 - Utiliser des messages de commit explicites.
 - Créer une Pull Request pour intégrer les modifications importantes.
 - Ne jamais effectuer de force push.

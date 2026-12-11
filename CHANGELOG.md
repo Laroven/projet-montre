@@ -6,6 +6,18 @@ Format : `## [AAAA-MM-JJ] Titre` puis la liste des changements (Ajouté / Modifi
 
 ---
 
+## [2026-12-11] Équipe et branches personnelles
+
+### Ajouté
+
+- Identifiants GitHub de l'équipe : Laroven, Romain1180, HectorLavernhe.
+- Branches personnelles `membre/laroven`, `membre/romain1180`, `membre/hectorlavernhe`, créées depuis `main`.
+- Décision D007 (organisation des branches, à valider).
+
+### Modifié
+
+- `CONTRIBUTING.md`, `CLAUDE.md`, `README.md`, `EQUIPE.md`, guide Claude et message d'accueil : travail sur branche personnelle puis rassemblement dans `main` par Pull Request.
+
 ## [2026-12-11] Initialisation de l'environnement collaboratif
 
 ### Ajouté

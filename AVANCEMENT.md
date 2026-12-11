@@ -17,7 +17,7 @@
 |---|---|---|---|---|---|---|
 | Modélisation de la montre sur Blender | À confirmer | P1 | En cours | À définir | Concept (ajustements possibles) | Issue « Réaliser la modélisation 3D de la montre » |
 | Configurer l'environnement collaboratif | Laroven | P0 | À valider | — | — | Issue « Configurer l'environnement collaboratif » |
-| Inviter les membres de l'équipe | Laroven | P0 | À faire | — | Identifiants GitHub des membres | Issue « Inviter les membres de l'équipe » |
+| Inviter les membres de l'équipe | Laroven | P0 | En cours | — | Acceptation des invitations par Romain1180 et HectorLavernhe | Issue « Inviter les membres de l'équipe » |
 | Ajouter les documents officiels | À confirmer | P0 | À faire | — | — | Issue « Ajouter les documents officiels » |
 | Analyser les critères d'évaluation | À confirmer | P1 | Backlog | — | Documents officiels | Issue « Analyser les critères d'évaluation » |
 | Identifier les livrables obligatoires | À confirmer | P1 | Backlog | — | Documents officiels | Issue « Identifier les livrables obligatoires » |
@@ -35,12 +35,12 @@
 | Date | Blocage | Impact | Responsable | Action attendue |
 |---|---|---|---|---|
 | 2026-12-11 | Documents officiels non encore transmis | Concept, livrables, échéances et répartition non définissables | Équipe | Déposer le brief dans `01_BRIEF/documents-originaux/` |
-| 2026-12-11 | Identifiants GitHub des deux autres membres inconnus | Invitations non envoyées | Laroven | Communiquer les identifiants |
+| 2026-12-11 | Invitations en attente d'acceptation | Romain1180 et HectorLavernhe ne peuvent pas encore pousser sur leur branche | Romain1180, HectorLavernhe | Accepter l'invitation reçue par e-mail |
 
 ## Prochaines étapes
 
-1. Inviter les deux autres membres sur le dépôt.
+1. Accepter les invitations (Romain1180, HectorLavernhe), cloner le dépôt et se placer sur sa branche personnelle.
 2. Déposer les documents officiels et lancer leur analyse.
-3. Compléter `EQUIPE.md` (noms, identifiants, rôles).
+3. Compléter `EQUIPE.md` (noms et rôles) et valider D006 / D007.
 4. Identifier le fichier Blender de référence et décider de son mode de stockage (Git LFS ou stockage externe).
 5. Construire le rétroplanning à partir des dates du brief.

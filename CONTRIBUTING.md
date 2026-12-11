@@ -4,7 +4,20 @@ Ce guide s'adresse à des personnes qui ne connaissent pas forcément GitHub. Il
 
 ## Le principe en une phrase
 
-`main` contient le travail validé. Pour chaque tâche, on crée une **branche** (une copie de travail), on y enregistre ses modifications (**commits**), on les envoie sur GitHub (**push**), puis on demande leur intégration dans `main` (**Pull Request**), relue par un autre membre.
+`main` contient le travail validé et rassemblé. **Chaque membre a sa propre branche** ; il y enregistre ses modifications (**commits**), les envoie sur GitHub (**push**), puis demande leur intégration dans `main` (**Pull Request**), relue par un autre membre.
+
+## Les branches de l'équipe
+
+| Branche | Qui | Usage |
+|---|---|---|
+| `main` | Toute l'équipe (via Pull Request uniquement) | Travail commun validé et assemblé |
+| `membre/laroven` | Laroven | Branche personnelle de travail |
+| `membre/romain1180` | Romain1180 | Branche personnelle de travail |
+| `membre/hectorlavernhe` | HectorLavernhe | Branche personnelle de travail |
+
+- On ne travaille **que sur sa propre branche** ; on ne pousse jamais sur la branche d'un autre membre.
+- On récupère régulièrement le contenu de `main` dans sa branche (section 2) pour rester à jour et limiter les conflits.
+- Pour une tâche importante ou expérimentale, on peut créer une sous-branche à partir de sa branche personnelle (voir section 4), puis la fusionner dans sa branche personnelle.
 
 ---
 
@@ -19,24 +32,38 @@ Terminal : `git clone https://github.com/Laroven/projet-montre.git`
 
 > Git LFS (fichiers lourds) est intégré à GitHub Desktop. En terminal, installez-le une fois : `git lfs install`.
 
-## 2. Récupérer les nouvelles modifications
+## 2. Se placer sur sa branche et récupérer les nouveautés
 
 À faire **avant chaque séance de travail**.
 
-1. Dans GitHub Desktop, sélectionner la branche `main` (menu *Current branch*).
-2. Cliquer sur *Fetch origin*, puis sur *Pull origin* si le bouton apparaît.
+1. Dans GitHub Desktop, menu *Current branch* → choisir **sa** branche (`membre/<identifiant>`). La première fois, elle apparaît dans l'onglet *Remote* ou après un *Fetch origin*.
+2. Cliquer sur *Fetch origin*, puis *Pull origin* si le bouton apparaît.
+3. Récupérer les travaux validés des autres : menu *Branch → Update from main* (ou *Merge into current branch…* → `main`).
 
-Terminal : `git switch main` puis `git pull`
+Terminal :
 
-## 3. Créer une branche
+```bash
+git switch membre/<identifiant>
+git pull
+git fetch origin
+git merge origin/main
+```
 
-1. *Current branch → New branch*.
-2. Nommer la branche selon la convention ci-dessous, à partir de `main`.
-3. Cliquer sur *Create branch*, puis *Publish branch*.
+## 3. Créer une sous-branche (facultatif)
 
-Terminal : `git switch -c feat/produit-3d-bracelet`
+Pour une tâche importante qu'on veut isoler :
+
+1. Se placer sur sa branche personnelle.
+2. *Current branch → New branch*, nommée selon la convention ci-dessous, **à partir de sa branche personnelle**.
+3. Une fois la tâche terminée, la fusionner dans sa branche personnelle (*Branch → Merge into current branch*) ou ouvrir une Pull Request vers `main`.
+
+Terminal : `git switch -c feat/produit-3d-bracelet membre/<identifiant>`
 
 ## 4. Nommer les branches
+
+Branches personnelles : `membre/<identifiant-github-en-minuscules>`.
+
+Sous-branches de tâche :
 
 | Type de travail | Convention | Exemple |
 |---|---|---|
@@ -71,7 +98,7 @@ Terminal : `git push` (la première fois : `git push -u origin <nom-de-branche>`
 
 ## 7. Créer une Pull Request
 
-1. Après le push, cliquer sur *Create Pull Request* (ou sur github.com, bouton *Compare & pull request*).
+1. Après le push, cliquer sur *Create Pull Request* (ou sur github.com, bouton *Compare & pull request*). Vérifier : **base = `main`**, **compare = sa branche personnelle**.
 2. Remplir le modèle proposé (objectif, tâche liée, fichiers, impacts, éléments à valider).
 3. Écrire `Closes #<numéro>` pour lier l'Issue.
 4. Désigner au moins un relecteur (*Reviewers*).
@@ -83,14 +110,14 @@ Procédure de l'équipe (appliquée même si GitHub ne peut pas l'imposer techni
 1. Au moins **un autre membre** relit la Pull Request et laisse un commentaire ou une approbation (*Review changes → Approve*).
 2. Les changements touchant une décision collective, la direction artistique validée ou le fichier Blender de référence nécessitent l'accord **des membres concernés**.
 3. L'auteur de la Pull Request ne la fusionne pas seul sans relecture, sauf correction mineure (faute de frappe, lien cassé) signalée dans la Pull Request.
-4. Fusion avec *Merge pull request*. La branche peut ensuite être supprimée sur GitHub (elle reste récupérable).
+4. Fusion avec *Merge pull request*. **Les branches personnelles `membre/…` ne sont jamais supprimées** : on continue à y travailler après la fusion (les sous-branches de tâche peuvent l'être).
 5. Mettre à jour la carte dans GitHub Projects (statut « Terminé »).
 
 Le détail est dans `00_GESTION_PROJET/suivi/PROCEDURE_VALIDATION.md`.
 
 ## 9. Éviter les conflits
 
-- Récupérer `main` avant de commencer et avant de créer une branche.
+- Récupérer `main` dans sa branche avant de commencer (section 2).
 - Travailler uniquement dans les dossiers de sa mission.
 - Faire des Pull Requests petites et fréquentes.
 - Ne pas modifier le même fichier qu'un autre membre en même temps : l'annoncer dans l'Issue.
