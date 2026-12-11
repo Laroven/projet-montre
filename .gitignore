@@ -1,0 +1,129 @@
+# =========================================================
+# .gitignore — projet-montre
+# Les fichiers ignorés NE SONT PAS sauvegardés sur GitHub :
+# conservez une copie de sécurité des sauvegardes importantes.
+# =========================================================
+
+# ---------- Secrets, identifiants, données confidentielles ----------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+secrets.*
+*-secrets.*
+credentials.*
+*credentials*.json
+*passwords*
+*access-token*
+*apikey*
+*api_key*
+*api-key*
+service-account*.json
+**/confidentiel/
+**/_confidentiel/
+**/donnees-personnelles/
+
+# ---------- Dossiers locaux non versionnés (convention d'équipe) ----------
+# Placez dans un dossier "_local" tout ce qui doit rester sur votre machine.
+**/_local/
+
+# ---------- Blender ----------
+# Sauvegardes automatiques (montre.blend1, montre.blend2…)
+*.blend[0-9]
+*.blend[0-9][0-9]
+# Fichiers de récupération et temporaires
+quit.blend
+*.blend@
+*.crash.txt
+# Caches (simulations, physique, baking, proxies)
+blendcache_*/
+**/cache/
+**/cache_*/
+*.bphys
+*.vdb
+**/BL_proxy/
+# Caches Python des scripts
+__pycache__/
+*.py[cod]
+
+# ---------- Vidéos et rendus lourds (stockage externe, voir RESSOURCES.md) ----------
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.m4v
+*.webm
+*.prores
+**/rendus/sequences/
+**/animations/sequences/
+**/exports-lourds/
+
+# ---------- Fichiers temporaires et de verrouillage ----------
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+~$*
+.~lock.*#
+*.lnk
+
+# ---------- Adobe / Affinity (fichiers de travail temporaires) ----------
+*.ai.tmp
+*.psd.tmp
+**/Adobe Premiere Pro Auto-Save/
+**/Adobe After Effects Auto-Save/
+**/*_AME/
+
+# ---------- macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+Icon?
+
+# ---------- Windows ----------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+
+# ---------- Développement (site web / application) ----------
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.vercel/
+coverage/
+.venv/
+venv/
+env/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- Éditeurs ----------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sublime-workspace
+
+# ---------- Claude Code (réglages personnels) ----------
+.claude/settings.local.json
