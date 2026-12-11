@@ -11,7 +11,7 @@ Notre espace de travail commun pour le projet montre est prêt sur GitHub. C'est
 **Liens**
 
 - Dépôt (privé) : https://github.com/Laroven/projet-montre
-- Tableau de suivi « Projet Montre — Pilotage » : onglet *Projects* du dépôt (https://github.com/Laroven/projet-montre/projects)
+- Tableau de suivi « Projet Montre — Pilotage » : https://github.com/users/Laroven/projects/1
 
 **Se connecter**
 
