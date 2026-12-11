@@ -4,7 +4,7 @@ Cette procédure s'applique à toute intégration dans `main`, que GitHub puisse
 
 ## Pourquoi une procédure manuelle ?
 
-Sur un compte GitHub Free, les règles de protection de branche (relecture obligatoire, interdiction du push direct) ne sont pas appliquées aux dépôts **privés**. Elles nécessitent un compte GitHub Pro ou Team. Tant que le dépôt reste sur un compte gratuit, la règle repose sur l'engagement de l'équipe et des assistants Claude (voir `CLAUDE.md`).
+Le dépôt est privé et appartient à un compte GitHub gratuit. Vérification faite le 2026-12-11 dans *Settings → Rules → Rulesets*, GitHub indique que les règles de protection ne seront pas appliquées à ce dépôt privé sans passage à une offre payante (compte d'organisation GitHub Team). Aucune règle n'a donc été créée, pour ne pas donner une fausse impression de protection : la règle repose sur l'engagement de l'équipe et des assistants Claude (voir `CLAUDE.md`).
 
 ## Règles
 
@@ -28,6 +28,6 @@ Sur un compte GitHub Free, les règles de protection de branche (relecture oblig
 | 4 | Relecteur ou auteur après approbation | *Merge pull request* | Terminé |
 | 5 | Auteur | Met à jour `AVANCEMENT.md` si nécessaire, dépose le rapport de mission | Terminé |
 
-## Si le compte passe un jour sur une offre qui le permet
+## Si l'équipe passe un jour sur une offre qui le permet
 
 Activer dans *Settings → Rules → Rulesets* une règle sur `main` : Pull Request obligatoire, 1 approbation, interdiction du force push et de la suppression de branche. Aucune souscription ne doit être faite sans accord de l'équipe.
